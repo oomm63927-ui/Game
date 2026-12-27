@@ -1,0 +1,6 @@
+{
+  "appId": "com.oomm.mivebor",
+  "appName": "میوه‌بُر",
+  "webDir": "www",
+  "android": { "backgroundColor": "#1a0f2e" }
+}
